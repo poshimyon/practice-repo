@@ -1,7 +1,8 @@
 import { MyStudentList } from "./my_student_list";
 import { Student } from "./student";
-import { VeteranTeacher } from "./teacher";
+import { VeteranTeacher } from "./veteran_teacher";
 
+// ここから Iterator パターンの実行サンプル。
 const studentList = new MyStudentList();
 studentList.addStudent(new Student("Akai Ryota", "M"));
 studentList.addStudent(new Student("Shiha Satomi", "F"));

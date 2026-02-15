@@ -1,10 +1,17 @@
 import { Aggregate } from "./aggregate";
 import { Iterator } from "./iterator_interface";
-import { MyStudentIterator } from "./my_student_iterator";
 import { StudentList } from "./student_list";
+import { StudentIterator } from "./student_iterator";
 
+/**
+ * StudentList に Iterator 生成機能を追加したクラス。
+ * @class MyStudentList
+ * @extends StudentList
+ * @implements Aggregate
+ */
 export class MyStudentList extends StudentList implements Aggregate {
+  // このリストを走査する Iterator を生成して返す。
   iterator(): Iterator {
-    return new MyStudentIterator(this);
+    return new StudentIterator(this);
   }
 }
