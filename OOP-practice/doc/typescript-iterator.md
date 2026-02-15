@@ -36,7 +36,7 @@ classDiagram
       +iterator() Iterator
     }
 
-    class MyStudentIterator {
+    class StudentIterator {
       -myStudentList: MyStudentList
       -index: number
       +hasNext() boolean
@@ -45,8 +45,8 @@ classDiagram
 
     StudentList <|-- MyStudentList
     Aggregate <|.. MyStudentList
-    Iterator <|.. MyStudentIterator
-    MyStudentIterator ..> MyStudentList
+    Iterator <|.. StudentIterator
+    StudentIterator ..> MyStudentList
     VeteranTeacher ..> Aggregate : use
     VeteranTeacher ..> Iterator : use
 ```
@@ -55,4 +55,4 @@ classDiagram
 - `VeteranTeacher` は `Aggregate` から `Iterator` を取得し、`hasNext()/next()` で生徒を順に呼び出す。
 - `Aggregate` と `Iterator` をインターフェース化して、走査対象と走査手順を分離。
 - `StudentList` は生徒管理の基本機能、`MyStudentList` は `iterator()` を提供する具体クラス。
-- `MyStudentIterator` は `MyStudentList` を参照して順次アクセスを実装。
+- `StudentIterator` は `MyStudentList` を参照して順次アクセスを実装。

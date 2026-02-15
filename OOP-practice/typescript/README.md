@@ -19,5 +19,14 @@
 
 - `VeteranTeacher`
 - `Aggregate` / `Iterator`
-- `StudentList` / `MyStudentList` / `MyStudentIterator`
+- `StudentList` / `MyStudentList` / `StudentIterator`
 - `iterator/` フォルダ内でクラスごとに分割
+
+## Adapter Pattern
+
+1. npx ts-node adapter_main.ts
+2. npx ts-node adapter/main.ts
+
+- `adapter/inheritance/`: 継承で適合する Adapter
+- `adapter/delegation/`: 委譲で適合する Adapter
+- 既存クラス (`Banner`) と利用側インターフェース (`Print`) の差分を吸収
