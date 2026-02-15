@@ -1,0 +1,2 @@
+export { VeteranTeacher } from "./teacher";
+
